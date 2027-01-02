@@ -2,7 +2,7 @@
 
 > A curated list of Bitcoin SV services and tools for developers.
 
-Bitcoin SV is the original Bitcoin, so [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin) ⭐ 1,358 | 🐛 23 | 📅 2026-11-28 is referred.
+Bitcoin SV is the original Bitcoin, so [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin) ⭐ 1,357 | 🐛 76 | 📅 2026-12-25 is referred.
 
 What is Bitcoin SV?
 
@@ -87,12 +87,12 @@ More info [here](https://bitcoinsv.io).
 
 ## Libraries
 
-* [`<qr-code>`](https://github.com/bitjson/qr-code) ⭐ 1,385 | 🐛 14 | 🌐 TypeScript | 📅 2023-02-28 – A no-framework, no-dependencies, customizable, animate-able, SVG-based `<qr-code>` HTML element.
-* [Bitcoin SV Lib](https://github.com/moneybutton/bsv) ⭐ 201 | 🐛 39 | 🌐 JavaScript | 📅 2023-11-20 - A pure and powerful JavaScript Bitcoin SV library. A fork of BitPay's bitcore-lib-cash, but for Bitcoin SV only. Maintained by Yours Inc.
-* [BitSV](https://github.com/AustEcon/bitsv) ⭐ 96 | 🐛 11 | 🌐 Python | 📅 2022-05-05 - An easy-to-use Python 3, Bitcoin SV library.
-* [Electrum Client](https://github.com/you21979/node-electrum-client) ⭐ 37 | 🐛 12 | 🌐 JavaScript | 📅 2023-11-01 - Electrum Protocol Client for Node.js.
+* [`<qr-code>`](https://github.com/bitjson/qr-code) ⭐ 1,379 | 🐛 14 | 🌐 TypeScript | 📅 2023-02-28 – A no-framework, no-dependencies, customizable, animate-able, SVG-based `<qr-code>` HTML element.
+* [Bitcoin SV Lib](https://github.com/moneybutton/bsv) ⭐ 199 | 🐛 39 | 🌐 JavaScript | 📅 2023-11-20 - A pure and powerful JavaScript Bitcoin SV library. A fork of BitPay's bitcore-lib-cash, but for Bitcoin SV only. Maintained by Yours Inc.
+* [BitSV](https://github.com/AustEcon/bitsv) ⭐ 95 | 🐛 11 | 🌐 Python | 📅 2022-05-05 - An easy-to-use Python 3, Bitcoin SV library.
+* [Electrum Client](https://github.com/you21979/node-electrum-client) ⭐ 38 | 🐛 12 | 🌐 JavaScript | 📅 2023-11-01 - Electrum Protocol Client for Node.js.
 * [bitcoinfilesjs](https://github.com/simpleledger/bitcoinfilesjs) ⭐ 18 | 🐛 12 | 🌐 TypeScript | 📅 2022-12-12 - A JavaScript Library for building transactions for Bitcoin Files Protocol (BFP). [SDK](https://github.com/BitcoinFiles/bitcoinfiles-sdk) ⭐ 40 | 🐛 20 | 🌐 JavaScript | 📅 2022-12-08
-* ECIES - Encrypt message with Bitcoin PublicKey, decrypt it with PrivateKey. BIE1 format, Electrum/Electron Cash Compatible. [JavaScript](https://github.com/monkeylord/electrum-ecies) ⭐ 10 | 🐛 1 | 🌐 JavaScript | 📅 2020-05-14/[Go](https://github.com/gitzhou/bitcoin-ecies) ⭐ 17 | 🐛 0 | 🌐 Go | 📅 2019-01-23
+* ECIES - Encrypt message with Bitcoin PublicKey, decrypt it with PrivateKey. BIE1 format, Electrum/Electron Cash Compatible. [JavaScript](https://github.com/monkeylord/electrum-ecies) ⭐ 9 | 🐛 1 | 🌐 JavaScript | 📅 2020-05-14/[Go](https://github.com/gitzhou/bitcoin-ecies) ⭐ 16 | 🐛 0 | 🌐 Go | 📅 2019-01-23
 * [bitcoinj-sv](https://gitlab.com/bitcoinj-sv/bitcoinj-sv/) - The bitcoinj-sv library is a Java implementation of the Bitcoin SV protocol. This library is a fork of Mike Hearn's original bitcoinj library aimed at supporting Bitcoin SV.
 * [Polynym](https://polynym.io/) - Simple BSV address resolution for Twetch, HandCash, RelayX and PayMail handles.
 * [Go Bitcoin](https://gobitcoinsv.com) - Bitcoin libraries in Golang.
@@ -101,7 +101,7 @@ More info [here](https://bitcoinsv.io).
 
 ## Projects
 
-* [Datapay](https://github.com/unwriter/datapay) ⭐ 84 | 🐛 16 | 🌐 JavaScript | 📅 2023-03-02 - Build and broadcast data transactions to the Bitcoin SV blockchain.
+* [Datapay](https://github.com/unwriter/datapay) ⭐ 84 | 🐛 15 | 🌐 JavaScript | 📅 2023-03-02 - Build and broadcast data transactions to the Bitcoin SV blockchain.
 * [bottle](https://github.com/interplanaria/bottle) ⭐ 84 | 🐛 21 | 🌐 CSS | 📅 2022-12-08 - A bitcoin browser.
 * [B Protocol](https://github.com/unwriter/B) ⭐ 70 | 🐛 2 | 📅 2019-04-12 - Bitcoin Simple Storage Protocol. [Try it](https://b.bitdb.network)
 * [planter](https://github.com/MerlinB/planter) ⚠️ Archived - A library for fetching and creating Metanet nodes on the Bitcoin SV blockchain.
@@ -117,7 +117,7 @@ More info [here](https://bitcoinsv.io).
 ## Infrastructure
 
 * Gateways - Browse/Upload metanet content. [Bico.Media](https://bico.media/) [Bitcoinfiles](https://www.bitcoinfiles.org/) [Bitpaste](https://www.bitpaste.app/)
-* [miniGate](https://github.com/monkeylord/MiniGate) ⭐ 17 | 🐛 3 | 🌐 JavaScript | 📅 2020-12-09 - launch your personal light-weight gateway.
+* [miniGate](https://github.com/monkeylord/MiniGate) ⭐ 16 | 🐛 3 | 🌐 JavaScript | 📅 2020-12-09 - launch your personal light-weight gateway.
 * [BitDB](https://bitdb.network/) - An autonomous database that continuously synchronizes itself with Bitcoin. See [planaria](https://docs.planaria.network/).
 * [BitBus](https://bitbus.network/) - Build your app or a smart wallet backend without running a Bitcoin full node.
 * Search Engines - [Oyo](https://oyo.cash/) [trends](https://trends.cash/)
@@ -178,4 +178,4 @@ To the extent possible under law, [Monkeylord](https://github.com/monkeylord/) h
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
